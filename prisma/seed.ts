@@ -4,7 +4,7 @@ import * as bcrypt from 'bcryptjs'
 const prisma = new PrismaClient()
 
 async function main() {
-  console.log('🌱 Starting seed...')
+  console.log(' Starting seed...')
 
   // Limpiar datos existentes en el orden correcto (por foreign keys)
   console.log('🗑️ Cleaning existing data...')
@@ -14,7 +14,7 @@ async function main() {
   console.log('Tenants deleted')
 
   // Crear tenants
-  console.log('🏢 Creating tenants...')
+  console.log(' Creating tenants...')
   const tenant1 = await prisma.tenant.create({
     data: {
       name: 'Tech Solutions Inc.',
@@ -130,7 +130,7 @@ async function main() {
   console.log('   User:  user@marketingpro.com / securepass')
   
   console.log('\nTenant 3 - Consulting Experts LLC:')
-  console.log('   Admin: admin@consultingexperts.com / password123')
+  console.log('   Admin: admin@consultingexperts.com / [password123]')
   console.log('   User:  user@consultingexperts.com / securepass')
 
   return {
